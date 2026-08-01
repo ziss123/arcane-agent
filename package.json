@@ -1,0 +1,24 @@
+{
+  "name": "arcane-agent",
+  "version": "1.0.0",
+  "description": "Arcane Agent Stack — AI Agent with Circle Agent Wallets + Nanopayments",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "agent:wallet": "node scripts/create-agent-wallet.js",
+    "agent:pay": "node scripts/nanopayment.js",
+    "agent:marketplace": "node scripts/discover-services.js"
+  },
+  "dependencies": {
+    "@circle-fin/developer-controlled-wallets": "^3.1.0",
+    "axios": "^1.19.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
